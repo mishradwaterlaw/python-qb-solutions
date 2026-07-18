@@ -1,4 +1,4 @@
-# Problem Solving and Python Programming — Exam-Ready Question Bank Solutions
+# Problem Solving and Python Programming  Exam-Ready Question Bank Solutions
 
 > Prepared strictly from the prescribed textbook *Problem Solving and Python Programming* (E. Balagurusamy) and the accompanying Question Bank. Answers are written in formal, university-exam style, organized unit-wise in the exact order of the question bank.
 
